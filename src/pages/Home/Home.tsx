@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import "./Home.css";
 
-
 import MenuLateral from "../../components/MenuLateral";
 import MenuUsuario from "../../components/MenuUsuario";
 import { useEffect, useState } from "react";
