@@ -3,32 +3,28 @@ import avatar from "../assets/avatar.png";
 import { useState } from "react";
 import { encerrarSessao, obterUsuario } from "../services/sessaoService";
 
+
 function MenuUsuario() {
+
     const navigate = useNavigate();
     const [menuAberto, setMenuAberto] = useState(false);
     const usuario = obterUsuario();
 
     function gerenciarLogout() {
         encerrarSessao();
-        navigate("/", { replace: true });
+        navigate("/", { replace: true })
     }
 
     return (
         <div className="menu-usuario">
-            <button
-                className="usuario"
-                type="button"
-                onClick={() => setMenuAberto(!menuAberto)}
-            >
+            <button className="usuario" type="button" onClick={() => setMenuAberto(!menuAberto)}>
                 <img src={avatar} alt="Foto de perfil" />
-                <span>Olá, {usuario?.nome || "Usuário"}!</span>
+                <span>Olá, {usuario?.nome}!</span>
                 <i className="fa-solid fa-chevron-down"></i>
             </button>
 
-            <div
-                id="opcoes-usuario"
-                className={`opcoes-usuario ${menuAberto ? "aberto" : ""}`}
-            >
+            <div id="opcoes-usuario" 
+                className={`opcoes-usuario ${menuAberto ? "aberto" : ""}`}>
                 <Link to="/perfil">
                     <i className="fa-solid fa-user"></i>
                     Meu Perfil

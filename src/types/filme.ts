@@ -4,7 +4,7 @@ export interface Filme {
     idFilme: number;
     titulo: string;
     sinopse: string;
-    dataLacamento: string;
+    dataLancamento: string;
     duracao: number;
     imagemCapa: string;
     idGenero: Genero[]

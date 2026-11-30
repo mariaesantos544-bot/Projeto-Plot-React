@@ -8,5 +8,7 @@ export async function fazerLogin(email: string, senha: string) : Promise<Respost
         senha
     })
 
-    return resposta.data; // resposta.data contém os dados retornados pelo servidor
+    return resposta.data; // resposta.data: contém os dados retornados pelo servidor.
 }
+
+
